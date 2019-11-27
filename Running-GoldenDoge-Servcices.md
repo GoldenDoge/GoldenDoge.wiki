@@ -20,11 +20,11 @@ Note about secrets on command line: `walletd` requires wallet password and HTTP 
   ```
 * On Windows
   ```
-  C:\> (echo <wallet_password> & echo <http_user>:<http_password>) | ./walletd <other parameters>
+  C:\GoldenDoge> (echo <wallet_password> & echo <http_user>:<http_password>) | ./walletd <other parameters>
   ```
 * On Windows, if wallet password is empty, we need special syntax to echo empty line
   ```
-  C:\> (echo( & echo <http_user>:<http_password>) | ./walletd <other parameters>
+  C:\GoldenDoge> (echo( & echo <http_user>:<http_password>) | ./walletd <other parameters>
   ```
 
 ## Handy examples
