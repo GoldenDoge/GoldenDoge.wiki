@@ -37,7 +37,7 @@ $ ./walletd --wallet-file=<file>
 Running a single `walletd` with external `GoldenDoged` on the same machine (in beta you can only use `127.0.0.1` instead of `localhost`):
 ```
 $ ./GoldenDoged
-$ ./walletd --wallet-file=<file> --GoldenDoged-remote-address=127.0.0.1:4081
+$ ./walletd --wallet-file=<file> --GoldenDoged-remote-address=127.0.0.1:4041
 ```
 
 Running a single `walletd` with external `GoldenDoged` on a different machine (if not using https, you can only use IP-address):
